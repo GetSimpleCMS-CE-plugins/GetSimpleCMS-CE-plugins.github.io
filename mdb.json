@@ -11,6 +11,17 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/module-Calendar/archive/refs/heads/main.zip"
     },
     {
+        "name": "Click Counter",
+        "id": "clickcounter",
+        "version": "1.0",
+        "update": "2026.12.03",
+        "info": "Lists the top 10 most-clicked links tracked by Click Counter, with a link to manage all links.",
+        "author": "risingisland",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-Click_Counter",
+        "wiki": "",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/module-Click_Counter/archive/refs/heads/main.zip"
+    },
+    {
         "name": "Custom Links",
         "id": "customlinks",
         "version": "1.2",
