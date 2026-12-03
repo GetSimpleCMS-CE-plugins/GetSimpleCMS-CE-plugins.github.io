@@ -818,6 +818,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-GS-BS/archive/refs/heads/main.zip"
     },
     {
+        "id": "gs_Clicks",
+        "name": "GS Click Counter",
+        "version": "1.4",
+        "update": "2026.12.03",
+        "info": "Track clicks on any link or button - shortcode, template tag, or a plain data attribute, no login required.",
+        "author": "risingisland",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Click_Counter/archive/refs/heads/1.4.zip"
+    },
+    {
         "id": "GS-CtM",
         "name": "GS Click-to-Mail",
         "version": "1.0",
@@ -864,6 +876,18 @@
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Live_Chat/",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Live_Chat/wiki",
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Live_Chat/archive/refs/heads/main.zip"
+    },
+    {
+        "id": "gs_Ratings",
+        "name": "GS Ratings",
+        "version": "1.2",
+        "update": "2026.12.03",
+        "info": "Add star ratings and thumbs up/down votes to any element via shortcodes or template tags.",
+        "author": "risingisland",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Ratings/archive/refs/heads/1.2.zip"
     },
     {
         "id": "gs_tables",
