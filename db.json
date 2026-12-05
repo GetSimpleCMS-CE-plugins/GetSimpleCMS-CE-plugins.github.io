@@ -1910,6 +1910,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-URI_Redirect_Plus/archive/refs/heads/master.zip"
     },
     {
+        "id": "VCardPro",
+        "name": "VCard Pro",
+        "version": "1.5",
+        "update": "2026.12.05",
+        "info": "Digital business cards - Add to contacts (VCF), scan QR code, install as "Chrome App" (PWA).",
+        "author": "risingisland",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-VCardPro",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-VCardPro/wiki",
+        "url": https://github.com/GetSimpleCMS-CE-plugins/plugin-VCardPro/archive/refs/heads/1.5.zip"
+    },
+    {
         "id": "VideoBubble",
         "name": "VideoBubble",
         "version": "1.1",
