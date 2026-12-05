@@ -1502,6 +1502,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-PlayGIF/archive/refs/heads/main.zip"
     },
     {
+        "id": "polling-surveys",
+        "name": "Polling & Questionnaire Surveys",
+        "version": "1.0",
+        "update": "2026.12.05",
+        "info": "Complete, production-ready Polling and Multi-Question Survey engine with SQLite storage, flexible scheduling, and responsive forms.",
+        "author": "risingisland",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Polling_Surveys",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Polling_Surveys/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Polling_Surveys/archive/refs/heads/main.zip"
+    },
+    {
         "id": "pluginManager",
         "name": "pluginManager 🔌",
         "version": "1.0",
