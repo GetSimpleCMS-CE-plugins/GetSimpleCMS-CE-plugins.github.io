@@ -185,5 +185,16 @@
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-Updates",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/module-Updates/wiki",
         "url": "https://github.com/GetSimpleCMS-CE-plugins/module-Updates/archive/refs/heads/1.1.zip"
+    },
+    {
+        "name": "VCard Pro",
+        "id": "vcardpro",
+        "version": "1.0",
+        "update": "2026.12.05",
+        "info": "Lists VCard Pro digital business cards with status and a quick edit link.",
+        "author": "risingisland",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-VCardPro",
+        "wiki": "",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/module-VCardPro/archive/refs/heads/main.zip"
     }
 ]
