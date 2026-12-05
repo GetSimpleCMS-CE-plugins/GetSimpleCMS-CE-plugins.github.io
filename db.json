@@ -1926,7 +1926,7 @@
         "name": "VCard Pro",
         "version": "1.5",
         "update": "2026.12.05",
-        "info": "Digital business cards - Add to contacts (VCF), scan QR code, install as "Chrome App" (PWA).",
+        "info": "Digital business cards - Add to contacts (VCF), scan QR code, install as 'Chrome App' (PWA).",
         "author": "risingisland",
         "tags": "",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-VCardPro",
