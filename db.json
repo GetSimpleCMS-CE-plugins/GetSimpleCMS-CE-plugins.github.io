@@ -386,14 +386,14 @@
     {
         "id": "Dashboard",
         "name": "Dashboard",
-        "version": "1.4",
-        "update": "2026.11.27",
+        "version": "1.5",
+        "update": "2026.12.07",
         "info": "Customizable admin dashboard shown after login.",
         "author": "risingisland",
         "tags": "tag-admin tag-gsce",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Dashboard",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Dashboard/wiki",
-        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Dashboard/archive/refs/heads/1.4.zip"
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Dashboard/archive/refs/heads/1.5.zip"
     },
     {
         "id": "debugCE",
@@ -1752,6 +1752,18 @@
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Simple_Input_Tabs/",
         "wiki": "",
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Simple_Input_Tabs/archive/main.zip"
+    },
+    {
+        "id": "simplepress",
+        "name": "SimplePress",
+        "version": "6.8.1",
+        "update": "2026.12.07",
+        "info": "WordPress-inspired administration theme, dashboard and secure admin toolkit",
+        "author": "Multicolor",
+        "tags": "tag-admin tag-gsce",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/archive/refs/heads/main.zip"
     },
     {
         "id": "siteData",
