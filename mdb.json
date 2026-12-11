@@ -79,8 +79,8 @@
     {
         "name": "NewsCenter",
         "id": "newscenter",
-        "version": "1.0",
-        "update": "2026.11.22",
+        "version": "1.1",
+        "update": "2026.12.11",
         "info": "Lists recent NewsCenter articles with status, author, and quick action links.",
         "author": "risingisland",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-NewsCenter",
