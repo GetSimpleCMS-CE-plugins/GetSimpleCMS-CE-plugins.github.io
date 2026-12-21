@@ -290,14 +290,14 @@
     {
         "id": "cookieMonster",
         "name": "Cookie Monster 🍪",
-        "version": "2.0",
-        "update": "2026.03.26",
+        "version": "3.0",
+        "update": "2026.12.21",
         "info": "Advanced cookieconsent plugin with GDPR options, styles and categories compatible with Google Consent Mode v2",
         "author": "multicolor",
         "tags": "",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-cookieMonster/",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-cookieMonster/wiki",
-        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-cookieMonster/archive/refs/heads/main.zip"
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-cookieMonster/archive/refs/heads/3.0.zip"
     },
     {
         "id": "Create_Static_HTML",
