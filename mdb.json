@@ -22,6 +22,17 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/module-Click_Counter/archive/refs/heads/main.zip"
     },
     {
+        "name": "Cuisine Categories",
+        "id": "cuisinecats",
+        "version": "1.0",
+        "update": "2026.12.22",
+        "info": "Lists Cuisine categories with item count and a quick edit link.",
+        "author": "risingisland",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-CuisineCats",
+        "wiki": "",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/module-CuisineCats/archive/refs/heads/main.zip"
+    },
+    {
         "name": "Custom Links",
         "id": "customlinks",
         "version": "1.2",
@@ -64,6 +75,17 @@
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-i18n_Galleries",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/module-i18n_Galleries/wiki",
         "url": "https://github.com/GetSimpleCMS-CE-plugins/module-i18n_Galleries/archive/refs/heads/main.zip"
+    },
+    {
+        "name": "Items Groups",
+        "id": "itemsgroups",
+        "version": "1.0",
+        "update": "2026.12.22",
+        "info": "Lists Items Manager groups with item count and layout, with a quick edit link.",
+        "author": "risingisland",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-ItemsManager",
+        "wiki": "",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/module-ItemsManager/archive/refs/heads/main.zip"
     },
     {
         "name": "Monster Galleries",
