@@ -312,6 +312,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Create_Static_HTML/archive/refs/heads/main.zip"
     },
     {
+        "id": "gs_Cuisine",
+        "name": "Cuisine Menu Manager",
+        "version": "1.1",
+        "update": "2026.12.22",
+        "info": "Restaurant menu manager with categories, items, allergens and price variants.",
+        "author": "risingisland",
+        "tags": "tag-content",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Cuisine/",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Cuisine/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-gs_Cuisine/archive/refs/heads/1.1.zip"
+    },
+    {
         "id": "currentevents",
         "name": "Current Events 📅",
         "version": "3.2",
@@ -1104,6 +1116,18 @@
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-IPblocker",
         "wiki": "",
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-IPblocker/archive/refs/heads/main.zip"
+    },
+    {
+        "id": "gs_items",
+        "name": "Items Manager",
+        "version": "1.8",
+        "update": "2026.12.22",
+        "info": "Products & services listing with groups, image carousels, lightbox and flexible layouts. (SQLite3 required)",
+        "author": "risingisland",
+        "tags": "tag-content",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Items_Manager",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Items_Manager/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Items_Manager/archive/refs/heads/1.8.zip"
     },
     {
         "id": "kt-blocklogin",
