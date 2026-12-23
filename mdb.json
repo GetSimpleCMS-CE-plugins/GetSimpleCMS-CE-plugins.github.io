@@ -156,13 +156,13 @@
     {
         "name": "Site Overview",
         "id": "siteoverview",
-        "version": "1.1",
-        "update": "2026.11.27",
+        "version": "1.2",
+        "update": "2026.12.23",
         "info": "Displays Page, Upload, and User count at a glance.",
         "author": "risingisland",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/module-Site_Overview/",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/module-Site_Overview/wiki",
-        "url": "https://github.com/GetSimpleCMS-CE-plugins/module-Site_Overview/archive/refs/heads/1.1.zip"
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/module-Site_Overview/archive/refs/heads/1.2.zip"
     },
     {
         "name": "Tiny Calculator",
