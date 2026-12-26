@@ -1132,14 +1132,14 @@
     {
         "id": "kt-blocklogin",
         "name": "KT Block Login",
-        "version": "2.1",
-        "update": "2024.01.29",
-        "info": "Block an IP address after 3 failed login attempts from login for 1 hour.",
-        "author": "MWK, risingisland",
+        "version": "2.5",
+        "update": "2026.12.26",
+        "info": "Block an IP address for 1 hour after 3 failed login attempts.",
+        "author": "MWK, risingisland, bhamann",
         "tags": "tag-security",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-KT_Block_Login/",
         "wiki": "",
-        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-KT_Block_Login/archive/refs/heads/main.zip"
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-KT_Block_Login/archive/refs/heads/2.5.zip"
     },
     {
         "id": "lazyLoading",
