@@ -180,6 +180,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-blockContent/archive/refs/heads/4.0.zip"
     },
     {
+        "id": "bulk_installer",
+        "name": "Bulk Plugin Installer",
+        "version": "1.1",
+        "update": "2027.01.01",
+        "info": "Install several plugins at once, one by one or from preset lists.",
+        "author": "risingisland",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer/archive/refs/heads/1.1.zip"
+    },
+    {
         "id": "carouselCreator",
         "name": "Carousel Creator 🎠",
         "version": "4.2",
@@ -1780,14 +1792,14 @@
     {
         "id": "simplepress",
         "name": "SimplePress",
-        "version": "6.8.2",
-        "update": "2026.12.23",
+        "version": "6.8.3",
+        "update": "2027.01.01",
         "info": "WordPress-inspired administration theme, dashboard and secure admin toolkit",
         "author": "Multicolor",
         "tags": "tag-admin tag-gsce",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/wiki",
-        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/archive/refs/heads/6.8.2.zip"
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/archive/refs/heads/6.8.3.zip"
     },
     {
         "id": "siteData",
