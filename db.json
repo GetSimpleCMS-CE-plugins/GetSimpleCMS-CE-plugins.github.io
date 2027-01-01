@@ -24,6 +24,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Accessibility-Sidebar/archive/main.zip"
     },
     {
+        "id": "ActivityLog",
+        "name": "Activity Log",
+        "version": "0.3.0",
+        "update": "2027.01.01",
+        "info": "Activity Log plugin for GetSimple CMS CE: read-only audit trail of logins, logouts, page edits, uploads and backups with retention control.",
+        "author": "fahad4x4",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-ActivityLog",
+        "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-ActivityLog/wiki",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-ActivityLog/archive/refs/heads/main.zip"
+    },
+    {
         "id": "AdminRenamer",
         "name": "AdminRenamer ☔",
         "version": "1.1",
