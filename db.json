@@ -1154,6 +1154,18 @@
         "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Items_Manager/archive/refs/heads/1.8.zip"
     },
     {
+        "id": "keep_backslashes",
+        "name": "Keep Backslashes",
+        "version": "1.0",
+        "update": "2027.01.01",
+        "info": "Keeps backslashes when a page is saved.",
+        "author": "BurninLeo",
+        "tags": "",
+        "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Keep_Backslashes/",
+        "wiki": "",
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Keep_Backslashes/archive/refs/heads/main.zip"
+    },
+    {
         "id": "kt-blocklogin",
         "name": "KT Block Login",
         "version": "2.5",
