@@ -194,14 +194,14 @@
     {
         "id": "bulk_installer",
         "name": "Bulk Plugin Installer",
-        "version": "1.1",
+        "version": "1.2",
         "update": "2027.01.01",
         "info": "Install several plugins at once, one by one or from preset lists.",
         "author": "risingisland",
         "tags": "",
         "repo": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer",
         "wiki": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer/wiki",
-        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer/archive/refs/heads/1.1.zip"
+        "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-Bulk_Plugin_Installer/archive/refs/heads/1.2.zip"
     },
     {
         "id": "carouselCreator",
